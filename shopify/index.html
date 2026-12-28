@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shopify Store Builds and Maintenance | Town4 Media Group</title>
-<meta name="description" content="Town4 Media Group builds and maintains Shopify store systems for clients and serves as the technology and Agentic Engineering partner for independent sister brands of Advisors Group International Inc.">
+<meta name="description" content="Shopify store builds, theme customization, catalog setup, and ongoing maintenance by Town4 Media Group for small businesses.">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -12,7 +12,7 @@
 <meta property="og:site_name" content="Town4 Media Group">
 <meta property="og:url" content="https://town4mediagroup.com/shopify/">
 <meta property="og:title" content="Shopify Store Builds and Maintenance | Town4 Media Group">
-<meta property="og:description" content="Town4 Media Group builds and maintains Shopify store systems for clients and serves as the technology and Agentic Engineering partner for independent sister brands of Advisors Group International Inc.">
+<meta property="og:description" content="Shopify store builds, theme customization, catalog setup, and ongoing maintenance by Town4 Media Group for small businesses.">
 <meta property="og:image" content="https://town4mediagroup.com/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -22,44 +22,118 @@
 <meta name="twitter:image" content="https://town4mediagroup.com/og.jpg">
 <link rel="canonical" href="https://town4mediagroup.com/shopify/">
 <style>
-  :root { --bg:#14141f; --panel:#1d1d2e; --ink:#eceaf4; --dim:#9a97ad; --fire:#e8452c; --sun:#f5a623; }
+:root { --bg:#14141f; --panel:#1d1d2e; --ink:#eceaf4; --dim:#9a97ad; --fire:#e8452c; --sun:#f5a623; }
   * { box-sizing:border-box; margin:0; }
   body { font-family:'Segoe UI', system-ui, sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; }
   .wrap { max-width:1040px; margin:0 auto; padding:0 1.5rem; }
-  nav { display:flex; justify-content:space-between; align-items:center; padding:1.2rem 0; }
+  nav.site { display:flex; justify-content:space-between; align-items:center; padding:1.2rem 0; gap:1rem; }
   .logo { font-weight:800; font-size:1.2rem; letter-spacing:.04em; color:var(--ink); text-decoration:none; margin-left:0; }
   .logo span { background:linear-gradient(90deg,var(--fire),var(--sun)); -webkit-background-clip:text; background-clip:text; color:transparent; }
-  nav a { color:var(--dim); text-decoration:none; font-size:.88rem; margin-left:1.4rem; }
-  nav a:hover, nav a[aria-current="page"] { color:var(--ink); }
-  .hero { padding:4.5rem 0 2.4rem; }
-  .hero h1 { font-size:clamp(2rem,5vw,3.2rem); font-weight:800; line-height:1.15; margin:0 0 1rem; max-width:720px; }
-  .hero p { color:var(--dim); max-width:680px; font-size:1.05rem; }
+  nav.site .links { display:flex; flex-wrap:wrap; align-items:center; justify-content:flex-end; }
+  nav.site .links a { color:var(--dim); text-decoration:none; font-size:.88rem; margin-left:1.15rem; }
+  nav.site .links a:hover, nav.site .links a[aria-current="page"] { color:var(--ink); }
+  nav.site .links a.cta-nav { display:inline-block; margin-left:1.15rem; padding:.4rem .9rem; background:linear-gradient(90deg,var(--fire),var(--sun)); color:#14141f; font-weight:700; text-decoration:none; border-radius:4px; font-size:.82rem; }
+  nav.site .links a.cta-nav:hover { color:#14141f; opacity:.92; }
+  .hero { padding:4.5rem 0 3rem; display:grid; grid-template-columns:1fr auto; gap:2rem; align-items:center; }
+  .hero.compact { padding:2.2rem 0 1.4rem; display:block; }
+  .hero-logo { height:200px; width:auto; opacity:.92; }
+  .kicker { color:var(--sun); font-size:.8rem; letter-spacing:.22em; text-transform:uppercase; font-weight:700; }
+  .hero h1 { font-size:clamp(2rem,5vw,3.2rem); font-weight:800; line-height:1.15; margin:.7rem 0 1rem; max-width:760px; }
+  .hero.compact h1 { margin:.45rem 0 .8rem; font-size:clamp(1.7rem,4vw,2.6rem); }
+  .hero h1 em { font-style:normal; background:linear-gradient(90deg,var(--fire),var(--sun)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .hero p { color:var(--dim); max-width:640px; font-size:1.05rem; }
   .cta { display:inline-block; margin-top:1.8rem; padding:.8rem 1.7rem; background:linear-gradient(90deg,var(--fire),var(--sun)); color:#14141f; font-weight:700; text-decoration:none; border-radius:4px; }
-  section { padding:2.4rem 0; }
-  h2 { font-size:1.5rem; font-weight:800; margin-bottom:1.1rem; }
+  .cta:hover { color:#14141f; }
+  .crumbs { font-size:.82rem; color:var(--dim); padding:.2rem 0 0; }
+  .crumbs a { color:var(--sun); text-decoration:none; }
+  .crumbs a:hover { color:var(--ink); }
+  section { padding:2.8rem 0; }
+  h2 { font-size:1.5rem; font-weight:800; margin-bottom:1.2rem; }
   h2::after { content:""; display:block; width:56px; height:4px; margin-top:.5rem; background:linear-gradient(90deg,var(--fire),var(--sun)); border-radius:2px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:1.1rem; }
+  .tile { background:var(--panel); border:1px solid #2b2b40; border-radius:8px; padding:1.4rem 1.3rem; }
+  .tile h3 { font-size:1rem; margin-bottom:.45rem; color:var(--sun); }
+  .tile p { font-size:.9rem; color:var(--dim); }
+  .tile p + p { margin-top:.55rem; }
+  .tile a { color:var(--sun); text-decoration:none; }
+  .tile a:hover { color:var(--ink); }
+  .price { color:var(--sun); font-weight:700; }
+  .note { background:var(--panel); border-left:4px solid var(--fire); border-radius:6px; padding:1.1rem 1.3rem; margin-top:1.6rem; color:var(--dim); font-size:.92rem; }
+  .note b { color:var(--ink); }
+  .note a { color:var(--sun); }
   .prose { color:var(--dim); max-width:720px; }
-  .prose p + p, .prose p + ul, .prose ul + p { margin-top:.9rem; }
+  .prose p + p, .prose p + ul, .prose ul + p, .prose p + .table-wrap, .prose .table-wrap + p { margin-top:.9rem; }
+  .prose a { color:var(--sun); }
   ul { padding-left:1.2rem; }
   li { margin:.4rem 0; }
   li strong { color:var(--ink); }
-  .faq { display:grid; gap:1.1rem; max-width:720px; }
-  .faq h3 { font-size:1rem; font-weight:700; color:var(--sun); margin-bottom:.35rem; }
+  .faq { display:grid; gap:1.3rem; max-width:720px; }
+  .faq h2, .faq h3 { font-size:1rem; font-weight:700; color:var(--sun); margin-bottom:.35rem; }
+  .faq h2::after { display:none; }
   .faq p { color:var(--dim); }
-  footer { border-top:1px solid #2b2b40; padding:2rem 0; font-size:.82rem; color:var(--dim); }
-  footer .wrap { display:flex; flex-wrap:wrap; gap:.8rem; justify-content:space-between; }
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline:2px solid var(--sun); outline-offset:2px;
+  }
+  .table-wrap { overflow-x:auto; margin:1rem 0 1.4rem; }
+  table { width:100%; border-collapse:collapse; font-size:.9rem; }
+  th, td { border:1px solid #2b2b40; padding:.75rem .85rem; text-align:left; vertical-align:top; overflow-wrap:anywhere; }
+  th { background:var(--panel); color:var(--sun); font-weight:700; }
+  td { color:var(--dim); }
+  td strong { color:var(--ink); }
+  a[href^="tel:"] { text-decoration:underline; }
+  main a { color:var(--sun); }
+  main a:hover { color:var(--ink); }
+  main .cta, main .cta:hover { color:#14141f; }
+  form { display:grid; gap:.9rem; max-width:640px; margin-top:.6rem; }
+  label { font-size:.83rem; font-weight:600; color:var(--ink); }
+  input, select, textarea { width:100%; padding:.7rem; border:1px solid #34344e; border-radius:5px; background:#101019; color:var(--ink); font:inherit; font-size:.95rem; }
+  input:focus, select:focus, textarea:focus { outline:2px solid var(--sun); }
+  .optin { display:flex; gap:.6rem; align-items:flex-start; background:var(--panel); border:1px solid #2b2b40; border-radius:6px; padding:.9rem; }
+  .optin input { width:auto; margin-top:.25rem; }
+  .optin span { font-size:.78rem; color:var(--dim); line-height:1.5; }
+  .optin a { color:var(--sun); }
+  button { background:linear-gradient(90deg,var(--fire),var(--sun)); color:#14141f; font-weight:700; padding:.85rem 1.7rem; border:0; border-radius:5px; cursor:pointer; font-size:.95rem; }
+  #form-status { font-size:.9rem; margin-top:.4rem; color:var(--sun); }
+  footer { border-top:1px solid #2b2b40; padding:2rem 0; font-size:.82rem; color:var(--dim); margin-top:1rem; }
+  footer .wrap { display:flex; flex-wrap:wrap; gap:1rem; justify-content:space-between; }
   footer a { color:var(--sun); text-decoration:none; }
-  footer .brand-line { width:100%; }
-  @media (max-width:700px){
-    nav { flex-wrap:wrap; gap:.7rem; }
-    nav .links { display:flex; flex-wrap:wrap; }
-    nav .links a { margin:0 1rem 0 0; }
+  footer a:hover { color:var(--ink); }
+  footer a[href^="tel:"] { text-decoration:underline; }
+  .footer-cols { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:1.4rem 2rem; width:100%; }
+  .foot-head { font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; font-weight:700; color:var(--ink); margin-bottom:.45rem; }
+  .footer-cols ul { list-style:none; padding:0; margin:0; }
+  .footer-cols li { margin:.22rem 0; }
+  .brand-line { width:100%; margin-top:.3rem; }
+  @media (max-width:800px){
+    .hero{grid-template-columns:1fr;}
+    .hero-logo{display:none;}
+    nav.site { flex-wrap:wrap; gap:.7rem; }
+    nav.site .links { justify-content:flex-start; }
+    nav.site .links a { margin:0 1rem .35rem 0; }
+    nav.site .links a.cta-nav { margin:0 0 .35rem 0; }
   }
 </style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://town4mediagroup.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Shopify",
+          "item": "https://town4mediagroup.com/shopify/"
+        }
+      ]
+    },
     {
       "@type": "Service",
       "name": "Shopify Store Builds and Maintenance",
@@ -120,111 +194,133 @@
 <body>
 <div class="wrap">
   <header>
-    <nav>
+    <nav class="site" aria-label="Primary">
       <a class="logo" href="/">TOWN<span>4</span> MEDIA GROUP</a>
-      <div class="links"><a href="/#systems">Systems</a><a href="/shopify/" aria-current="page">Shopify</a><a href="/#design">Design</a><a href="/#request">Start a Request</a></div>
+      <div class="links"><a href="/systems/">Systems</a><a href="/shopify/" aria-current="page">Shopify</a><a href="/design/">Design</a><a href="/destination-guides/">Guides</a><a href="/projects/">Projects</a><a href="/contact/">Contact</a><a class="cta-nav" href="/#request">Start a Request</a></div>
     </nav>
   </header>
   <main>
-  <div class="hero">
-    <h1>Shopify shops, built and looked after</h1>
-    <p>Town4 Media Group builds new Shopify shops and takes care of the ones you already have. We build and maintain Shopify store systems for clients and serve as the technology and Agentic Engineering partner for independent sister brands of Advisors Group International Inc. Tell us where your shop is today and we'll start there.</p>
-    <a class="cta" href="https://town4mediagroup.com/#request">Tell us about your shop</a>
-  </div>
-
-  <section>
-    <h2>A new shop, built around how you sell</h2>
-    <div class="prose">
-      <p>We set up your Shopify shop to fit your business. Depending on what you need, that can include:</p>
-      <ul>
-        <li>Choosing and setting up a theme, with custom sections where they make sense</li>
-        <li>Adding your products and collections</li>
-        <li>Payments, shipping and tax settings</li>
-        <li>Your core pages, plus page titles and descriptions for search</li>
-        <li>A preview of the shop for you to check before it goes live</li>
-      </ul>
-      <p>Need a logo or product artwork too? We do custom design, and we can turn old, low-resolution logos into clean vector files.</p>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">Shopify</span></nav>
+    <div class="hero compact">
+      <h1>Shopify shops, built and looked after</h1>
+      <p>Town4 Media Group builds new Shopify shops and takes care of the ones you already have. We build and maintain Shopify store systems for clients and serve as the technology and Agentic Engineering partner for independent sister brands of Advisors Group International Inc. Tell us where your shop is today and we'll start there.</p>
+      <a class="cta" href="/#request">Tell us about your shop</a>
     </div>
-  </section>
 
-  <section>
-    <h2>Care for the shop you already have</h2>
-    <div class="prose">
-      <p>Already on Shopify and short on time? We can handle the upkeep so you can get back to running the business.</p>
-      <ul>
-        <li>Theme and app updates</li>
-        <li>Fixing what breaks, like links, pages or checkout settings</li>
-        <li>Product, collection and page edits</li>
-        <li>Small changes and new page sections</li>
-        <li>Working with the theme and apps you already have, instead of pushing a rebuild</li>
-      </ul>
-      <p>Some folks want ongoing help. Some only need one thing fixed. Let us know which one fits you.</p>
-    </div>
-  </section>
-
-  <section>
-    <h2>How we work</h2>
-    <div class="prose">
-      <ul>
-        <li><strong>We start by listening.</strong> First we talk about what your shop needs right now. Then we figure out the plan together.</li>
-        <li><strong>No password sharing.</strong> We use Shopify's collaborator access. You approve our request, you choose what we can reach, and you can remove our access any time.</li>
-        <li><strong>Your shop stays yours.</strong> It's your Shopify account, your plan and your content.</li>
-        <li><strong>You see it first.</strong> We show you changes before they go live.</li>
-        <li><strong>AI where it helps.</strong> Town4 Media Group uses AI to develop solutions for businesses through AI solutions architecture and agentic engineering. If a workflow would save your shop time, we'll show you how it works and you decide.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section>
-    <h2>Who this is for</h2>
-    <div class="prose">
-      <ul>
-        <li>Small businesses getting ready to open a Shopify shop</li>
-        <li>Owners already on Shopify who don't have time for the upkeep</li>
-        <li>Anyone who wants someone they can call when the next thing comes up</li>
-      </ul>
-      <p>We'd rather be the people you come back to every time than a one-time job. Each problem we solve for you is how we earn that.</p>
-    </div>
-  </section>
-
-  <section>
-    <h2>Questions folks ask</h2>
-    <div class="faq">
-      <div>
-        <h3>Do I still pay Shopify?</h3>
-        <p>Yes. Your Shopify plan is billed by Shopify. Our work is billed separately, by us.</p>
+    <section id="new-shop">
+      <h2>A new shop, built around how you sell</h2>
+      <div class="prose">
+        <p>We set up your Shopify shop to fit your business. Depending on what you need, that can include:</p>
+        <ul>
+          <li>Choosing and setting up a theme, with custom sections where they make sense</li>
+          <li>Adding your products and collections</li>
+          <li>Payments, shipping and tax settings</li>
+          <li>Your core pages, plus page titles and descriptions for search</li>
+          <li>A preview of the shop for you to check before it goes live</li>
+        </ul>
+        <p>Need a logo or product artwork too? We do custom design, and we can turn old, low-resolution logos into clean vector files.</p>
       </div>
-      <div>
-        <h3>How do you get into my shop?</h3>
-        <p>Through Shopify's collaborator access. We send a request, you approve it with a code from your Shopify admin, and you pick the permissions. You can remove our access whenever you want.</p>
-      </div>
-      <div>
-        <h3>Can you work on my current theme?</h3>
-        <p>Usually, yes. We'd rather improve what's already working than start over.</p>
-      </div>
-      <div>
-        <h3>What does it cost?</h3>
-        <p>Every shop is different, so we talk through what you need first and then give you a quote.</p>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <section>
-    <h2>Let's talk about your shop</h2>
-    <div class="prose">
-      <p>Whether you're starting a new Shopify shop or need help with the one you have, tell us what's going on. Use the form and we'll get back to you.</p>
-    </div>
-    <a class="cta" href="https://town4mediagroup.com/#request">Start a request</a>
-  </section>
+    <section id="shop-care">
+      <h2>Care for the shop you already have</h2>
+      <div class="prose">
+        <p>Already on Shopify and short on time? We can handle the upkeep so you can get back to running the business.</p>
+        <ul>
+          <li>Theme and app updates</li>
+          <li>Fixing what breaks, like links, pages or checkout settings</li>
+          <li>Product, collection and page edits</li>
+          <li>Small changes and new page sections</li>
+          <li>Working with the theme and apps you already have, instead of pushing a rebuild</li>
+        </ul>
+        <p>Some folks want ongoing help. Some only need one thing fixed. Let us know which one fits you.</p>
+      </div>
+    </section>
+
+    <section id="how-we-work">
+      <h2>How we work</h2>
+      <div class="prose">
+        <ul>
+          <li><strong>We start by listening.</strong> First we talk about what your shop needs right now. Then we figure out the plan together.</li>
+          <li><strong>No password sharing.</strong> We use Shopify's collaborator access. You approve our request, you choose what we can reach, and you can remove our access any time.</li>
+          <li><strong>Your shop stays yours.</strong> It's your Shopify account, your plan and your content.</li>
+          <li><strong>You see it first.</strong> We show you changes before they go live.</li>
+          <li><strong>AI where it helps.</strong> Town4 Media Group uses AI to develop solutions for businesses through AI solutions architecture and agentic engineering. If a workflow would save your shop time, we'll show you how it works and you decide.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="who-this-is-for">
+      <h2>Who this is for</h2>
+      <div class="prose">
+        <ul>
+          <li>Small businesses getting ready to open a Shopify shop</li>
+          <li>Owners already on Shopify who don't have time for the upkeep</li>
+          <li>Anyone who wants someone they can call when the next thing comes up</li>
+        </ul>
+        <p>We'd rather be the people you come back to every time than a one-time job. Each problem we solve for you is how we earn that.</p>
+      </div>
+    </section>
+
+    <section id="shopify-faq">
+      <h2>Questions folks ask</h2>
+      <div class="faq">
+        <div>
+          <h3>Do I still pay Shopify?</h3>
+          <p>Yes. Your Shopify plan is billed by Shopify. Our work is billed separately, by us.</p>
+        </div>
+        <div>
+          <h3>How do you get into my shop?</h3>
+          <p>Through Shopify's collaborator access. We send a request, you approve it with a code from your Shopify admin, and you pick the permissions. You can remove our access whenever you want.</p>
+        </div>
+        <div>
+          <h3>Can you work on my current theme?</h3>
+          <p>Usually, yes. We'd rather improve what's already working than start over.</p>
+        </div>
+        <div>
+          <h3>What does it cost?</h3>
+          <p>Every shop is different, so we talk through what you need first and then give you a quote.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="shopify-cta">
+      <h2>Let's talk about your shop</h2>
+      <div class="prose">
+        <p>Whether you're starting a new Shopify shop or need help with the one you have, tell us what's going on. Use the form and we'll get back to you.</p>
+      </div>
+      <a class="cta" href="/#request">Start a request</a>
+    </section>
   </main>
 </div>
 
 <footer>
   <div class="wrap">
-    <div>&copy; 2026 Town4 Media Group, a brand of Advisors Group International Inc &middot; 43 Brookgreen Cir N, Montgomery TX 77356 &middot; <a href="tel:+19362976464">(936) 297-6464</a> &middot; Hours: Monday through Friday, 7:00 am to 7:00 pm Central &middot; We serve clients across the United States.</div>
-    <div><a href="/privacy.html">Privacy Policy</a> &middot; <a href="/terms.html">Terms of Use</a></div>
-    <div class="brand-line">Town4 Media Group, a brand of Advisors Group International Inc.</div>
+    <div class="footer-cols">
+      <div>
+        <p class="foot-head">Services</p>
+        <ul>
+          <li><a href="/systems/">Systems</a></li>
+          <li><a href="/shopify/">Shopify</a></li>
+          <li><a href="/design/">Design</a></li>
+          <li><a href="/destination-guides/">Destination Guides</a></li>
+          <li><a href="/projects/">Projects</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-head">Help &amp; Legal</p>
+        <ul>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/support/">Support</a></li>
+          <li><a href="/faq/">FAQ</a></li>
+          <li><a href="/privacy.html">Privacy Policy</a></li>
+          <li><a href="/terms.html">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="brand-line">&copy; 2026 Town4 Media Group, a brand of Advisors Group International Inc &middot; 43 Brookgreen Cir N, Montgomery TX 77356 &middot; <a href="tel:+19362976464">(936) 297-6464</a> &middot; Hours: Monday through Friday, 7:00 am to 7:00 pm Central &middot; We serve clients across the United States.</p>
   </div>
 </footer>
+
 </body>
 </html>

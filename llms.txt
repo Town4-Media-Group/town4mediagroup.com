@@ -4,30 +4,63 @@
 
 Town4 Media Group is a brand of Advisors Group International Inc.
 
-Town4 Media Group uses AI to develop solutions for businesses through AI solutions architecture and agentic engineering: assistants, systems, and communications that run themselves.
+Town4 Media Group creates products and templates, and delivers Agentic Engineering for small businesses.
 
 ## Services
 
-Small-business systems: Notion templates; Google Workspace and Microsoft 365 templates; AI skills and assistants; business communications; custom workflows.
+Agentic Engineering and business systems: Notion templates; Google Workspace and Microsoft 365 templates; AI skills and assistants; business communications; custom workflows. See /systems/.
 
-Design: custom design and artwork; vectorize and recreation.
+Design and production: custom design and artwork; vectorize and recreation. See /design/.
 
-Shopify store builds and maintenance: Town4 Media Group builds new Shopify shops and takes care of the ones you already have. (See /shopify/.) Every shop is different; a quote comes after talking through what is needed.
+Shopify store builds and maintenance: new shops, theme customization, catalog setup, and ongoing maintenance for small businesses. See /shopify/. Every shop is different; a quote comes after talking through what is needed.
+
+## Destination Guides & Travel Planners
+
+Town4 publishes Destination Guides and Travel Planners. Alaska and New York City pilot editions are in preparation. See /destination-guides/.
+
+Editions:
+
+- Destination Guide (Free)
+- Standard Travel Planner ($4.95)
+- Premium Travel Planner ($9.95)
+
+Launch formats:
+
+- Web Edition: free public overview on town4mediagroup.com
+- Notion: interactive workspace with linked databases, itineraries, budgets, and checklists (built to work on Notion's free plan)
+- Gemini Notebook Companion: source-grounded Q&A companion; Google sign-in required
+- Printable PDF: offline-ready reference for travel and low-signal areas
+
+Sponsors and local businesses: /destination-guides/partners/
+
+A guide is not a source of truth. Verify hours, closures, and schedules with official sources.
 
 ## Projects
 
-Town4 Media Group serves as the technology and Agentic Engineering partner for independent sister brands of Advisors Group International Inc (Travel Shertz, Souvenir Safari, Texas Shirt Works) without owning or operating their shops.
+Town4 Media Group creates products, templates, and working systems. Public work is framed around those products and the commerce and business systems put into production, not as a marketing agency. See /projects/.
 
 ## Contact
 
 Phone: (936) 297-6464
 Address: 43 Brookgreen Cir N, Montgomery TX 77356
 Hours: Monday through Friday, 7:00 am to 7:00 pm Central
+Service area: United States
 Start a request: https://town4mediagroup.com/#request
+Contact page: https://town4mediagroup.com/contact/
+Support: https://town4mediagroup.com/support/
+FAQ: https://town4mediagroup.com/faq/
 
 ## Pages
 
 - [Home](https://town4mediagroup.com/)
+- [Systems](https://town4mediagroup.com/systems/)
 - [Shopify store builds and maintenance](https://town4mediagroup.com/shopify/)
+- [Design](https://town4mediagroup.com/design/)
+- [Projects](https://town4mediagroup.com/projects/)
+- [Destination Guides & Travel Planners](https://town4mediagroup.com/destination-guides/)
+- [Destination Guide Partners](https://town4mediagroup.com/destination-guides/partners/)
+- [Contact](https://town4mediagroup.com/contact/)
+- [FAQ](https://town4mediagroup.com/faq/)
+- [Support](https://town4mediagroup.com/support/)
 - [Privacy Policy](https://town4mediagroup.com/privacy.html)
 - [Terms of Use](https://town4mediagroup.com/terms.html)
